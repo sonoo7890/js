@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    
+<div class="box">
+    <h2>Signup</h2>
+        <p id="errname"></p>
+        Enter name: <input type="text" id="name" placeholder="Enter Name"><br> 
+
+        <p id="errnumber"></p>
+        Enter Number: <input type="text" id="number" placeholder="Enter Number"><br>
+        
+        <p id="erremail"></p>
+        Enter Email: <input type="text" id="email" placeholder="Enter Email"><br>
+        
+        <p id="errpass"></p>
+        Enter Password: <input type="text" id="pass" placeholder="Enter Password"><br>
+        
+        <p id="errcpass"></p>
+        Enter Cpass: <input type="text" id="cpass" placeholder="Enter Cpass"><br> 
+        
+        <input type="submit" value="Sign-up" onclick="return formValidate()"> <!--page ke reload ko rokhne ke liye-->
+        
+    
+    
+    <button onclick="signup()">Signup</button>
+    <p id="msg"></p>
+    </div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+</head>
+<body>
+
+<h1>Home Page</h1>
+<h3 id="username"></h3>
+
+<p>You are now logged in.</p>
+
+<button onclick="logout()">Logout</button>
+
+<script>
+    let name = localStorage.getItem("name");
+    document.getElementById("username").innerText =
+        "Hello " + name;
+
+    function logout() {
+        localStorage.clear();
+        window.location.href = "signup.html";
+    }
+</script>
+
+</body>
+</html>

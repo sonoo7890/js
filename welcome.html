@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2 id="msg"></h2>
+<p>Login Successful ✅</p>
+
+<button onclick="goHome()">Go to Home</button>
+
+<script>
+    let name = localStorage.getItem("name");
+    document.getElementById("msg").innerText =
+        "Welcome " + name;
+
+    function goHome() {
+        window.location.href = "home.html";
+    }
+</script>
+
+</body>
+</html>
